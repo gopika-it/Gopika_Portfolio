@@ -7,7 +7,7 @@ export default function NotFoundPage() {
   return (
     <>
       <Seo
-        title="404 — Page Not Found | Gopika S"
+        title="404 — Page Not Found | Gopika - Portfolio"
         description="The requested page could not be found in Gopika S's portfolio."
       />
       <section className="paper-grain flex min-h-[70svh] items-center bg-cream py-20">

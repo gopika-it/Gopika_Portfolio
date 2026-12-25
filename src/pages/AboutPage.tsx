@@ -9,7 +9,7 @@ export default function AboutPage() {
   return (
     <>
       <Seo
-        title="About — Gopika S"
+        title="About — Gopika - Portfolio"
         description="About Gopika S: B.Tech Information Technology student at Nandha Engineering College, academic background, learning philosophy, and problem-solving journey."
       />
 

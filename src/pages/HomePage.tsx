@@ -18,7 +18,7 @@ export default function HomePage() {
   return (
     <>
       <Seo
-        title="Gopika S — Software Developer Portfolio"
+        title="Gopika - Portfolio"
         description="Portfolio of Gopika S, a B.Tech Information Technology student at Nandha Engineering College building full-stack applications and AI-assisted learning tools."
       />
 

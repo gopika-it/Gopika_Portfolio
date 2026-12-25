@@ -36,7 +36,7 @@ export default function AchievementsPage() {
   return (
     <>
       <Seo
-        title="Achievements & Certifications — Gopika S"
+        title="Achievements & Certifications — Gopika - Portfolio"
         description="Certifications, Marcello Tech internship certificate, Zero Origin 2026 hackathon shortlist, paper presentations, LeetCode milestone, and GitHub badges."
       />
 

@@ -32,7 +32,7 @@ export default function ProjectDetailPage() {
   return (
     <>
       <Seo
-        title={`${project.title} — Gopika S`}
+        title={`${project.title} — Gopika - Portfolio`}
         description={project.shortDescription}
       />
 

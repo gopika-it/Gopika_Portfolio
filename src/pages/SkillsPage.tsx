@@ -18,7 +18,7 @@ export default function SkillsPage() {
   return (
     <>
       <Seo
-        title="Skills — Gopika S"
+        title="Skills — Gopika - Portfolio"
         description="Technical skills of Gopika S organized by category: Programming Languages, Frontend, Backend, Databases, and Developer Tools."
       />
 

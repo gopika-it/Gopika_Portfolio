@@ -9,7 +9,7 @@ export default function ExperiencePage() {
   return (
     <>
       <Seo
-        title="Experience — Gopika S"
+        title="Experience — Gopika - Portfolio"
         description="Internship experience of Gopika S at Marcello Tech — Software Testing & Automation Intern focused on manual Android APK testing and AI-powered QA workflows."
       />
 

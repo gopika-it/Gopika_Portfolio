@@ -209,7 +209,7 @@ export default function ContactPage() {
   return (
     <>
       <Seo
-        title="Contact — Gopika S"
+        title="Contact — Gopika - Portfolio"
         description="Get in touch with Gopika S for software engineering internships, collaborations, and project discussions."
       />
 

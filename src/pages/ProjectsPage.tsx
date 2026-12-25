@@ -112,7 +112,7 @@ export default function ProjectsPage() {
   return (
     <>
       <Seo
-        title="Projects — Gopika S"
+        title="Projects — Gopika - Portfolio"
         description="Selected Individual Projects and Collaborative Projects by Gopika S, grounded in verified resume details and public GitHub repositories."
       />
 
